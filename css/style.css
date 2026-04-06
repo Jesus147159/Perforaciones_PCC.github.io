@@ -691,10 +691,6 @@ a{
   .hero-title{
     font-size:4.1rem;
   }
-
-  .section-title-large{
-    font-size:3.2rem;
-  }
 }
 
 @media (max-width: 991.98px){
@@ -805,10 +801,6 @@ a{
 
   .section-title{
     font-size:1.9rem;
-  }
-
-  .section-title-large{
-    font-size:2.4rem;
   }
 
   .about-visual-stack{
